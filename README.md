@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "A needle is not sharp at both ends." – Chinese Proverb
+> "To affect the quality of the day, that is the highest of arts." – Henry David Thoreau
 <!--README_QUOTE_END-->
