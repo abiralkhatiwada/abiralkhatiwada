@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "To affect the quality of the day, that is the highest of arts." – Henry David Thoreau
+> "Do it with passion, or not at all." – Rosa Nouchette Carey
 <!--README_QUOTE_END-->
