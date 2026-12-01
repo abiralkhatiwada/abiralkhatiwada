@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Do it with passion, or not at all." – Rosa Nouchette Carey
+> "You can't tell big dreams to small minded people." – Steve Harvey
 <!--README_QUOTE_END-->
