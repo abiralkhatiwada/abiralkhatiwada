@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "You can't tell big dreams to small minded people." – Steve Harvey
+> "Discontent is the first necessity of progress." – Thomas Edison
 <!--README_QUOTE_END-->
