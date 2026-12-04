@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Discontent is the first necessity of progress." – Thomas Edison
+> "Failure means you've now learned another valuable lesson that pushes you one step closer to success." – Steve Harvey
 <!--README_QUOTE_END-->
