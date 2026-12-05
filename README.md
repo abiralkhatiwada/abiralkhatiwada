@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Failure means you've now learned another valuable lesson that pushes you one step closer to success." – Steve Harvey
+> "Duty makes us do things well, but love makes us do them beautifully." – Zig Ziglar
 <!--README_QUOTE_END-->
