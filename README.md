@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Duty makes us do things well, but love makes us do them beautifully." – Zig Ziglar
+> "Do not try to be on the side of the majority, but live according to your inner laws." – Marcus Aurelius
 <!--README_QUOTE_END-->
