@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Do not try to be on the side of the majority, but live according to your inner laws." – Marcus Aurelius
+> "You can not live your life just based on what everyone else thinks." – Joyce Meyer
 <!--README_QUOTE_END-->
