@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "You can not live your life just based on what everyone else thinks." – Joyce Meyer
+> "Time is more valuable than money. You can get more money, but you cannot get more time." – Jim Rohn
 <!--README_QUOTE_END-->
