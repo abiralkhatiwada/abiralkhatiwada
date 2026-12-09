@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Time is more valuable than money. You can get more money, but you cannot get more time." – Jim Rohn
+> "Always be a first-rate version of yourself, instead of a second-rate version of someone else." – Judy Garland
 <!--README_QUOTE_END-->
