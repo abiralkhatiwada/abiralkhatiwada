@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Always be a first-rate version of yourself, instead of a second-rate version of someone else." – Judy Garland
+> "A poet should be so crafty with words that he is envied even for his pains." – Criss Jami
 <!--README_QUOTE_END-->
