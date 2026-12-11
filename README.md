@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "A poet should be so crafty with words that he is envied even for his pains." – Criss Jami
+> "Fear can hold you prisoner. Hope can set you free." – Stephen King
 <!--README_QUOTE_END-->
