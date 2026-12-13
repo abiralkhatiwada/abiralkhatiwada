@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "On the other side of the clouds is a bright blue sky." – Unknown
+> "In order to be walked over, you have to be lying down." – Celestine Chua
 <!--README_QUOTE_END-->
