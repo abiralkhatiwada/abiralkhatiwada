@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "In order to be walked over, you have to be lying down." – Celestine Chua
+> "Those who know, do. Those that understand, teach." – Aristotle
 <!--README_QUOTE_END-->
