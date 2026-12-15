@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Those who know, do. Those that understand, teach." – Aristotle
+> "Stop being a prisoner of your past. Become the architect of your future." – Robin Sharma
 <!--README_QUOTE_END-->
