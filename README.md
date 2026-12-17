@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Life is what happens to you while you're busy making other plans." – John Lennon
+> "Expectations ruin relationships." – Neale Donald Walsch
 <!--README_QUOTE_END-->
