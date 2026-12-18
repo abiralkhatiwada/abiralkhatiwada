@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Expectations ruin relationships." – Neale Donald Walsch
+> "Happiness is not a goal...it's a by-product of a life well lived." – Eleanor Roosevelt
 <!--README_QUOTE_END-->
