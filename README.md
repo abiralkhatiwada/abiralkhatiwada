@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Happiness is not a goal...it's a by-product of a life well lived." – Eleanor Roosevelt
+> "Success is the sum of small efforts, repeated day in and day out." – Robert Collier
 <!--README_QUOTE_END-->
