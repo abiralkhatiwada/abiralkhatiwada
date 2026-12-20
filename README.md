@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Success is the sum of small efforts, repeated day in and day out." – Robert Collier
+> "Only the educated are free." – Epictetus
 <!--README_QUOTE_END-->
