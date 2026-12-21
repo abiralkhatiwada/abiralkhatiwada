@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Only the educated are free." – Epictetus
+> "Talk is cheap. Show me the code." – Linus Torvalds
 <!--README_QUOTE_END-->
