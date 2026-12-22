@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Talk is cheap. Show me the code." – Linus Torvalds
+> "Even if you stumble and fall down, it doesn't mean you've chosen the wrong path." – Zen Proverb
 <!--README_QUOTE_END-->
