@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Even if you stumble and fall down, it doesn't mean you've chosen the wrong path." – Zen Proverb
+> "Rewards and punishment is the lowest form of education." – Zhuangzi
 <!--README_QUOTE_END-->
