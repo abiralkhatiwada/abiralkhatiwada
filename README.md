@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Rewards and punishment is the lowest form of education." – Zhuangzi
+> "The real art in learning takes place as we move beyond proficiency, when our work becomes an expression of our essence." – Josh Waitzkin
 <!--README_QUOTE_END-->
