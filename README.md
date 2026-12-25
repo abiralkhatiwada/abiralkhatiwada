@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "The real art in learning takes place as we move beyond proficiency, when our work becomes an expression of our essence." – Josh Waitzkin
+> "Knowing is not enough, we must apply. Willing is not enough, we must do." – Bruce Lee
 <!--README_QUOTE_END-->
