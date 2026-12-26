@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Knowing is not enough, we must apply. Willing is not enough, we must do." – Bruce Lee
+> "Not all of us can do great things. But we can do small things with great love." – Mother Teresa
 <!--README_QUOTE_END-->
