@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Not all of us can do great things. But we can do small things with great love." – Mother Teresa
+> "Judge a man by his questions rather than his answers." – Voltaire
 <!--README_QUOTE_END-->
