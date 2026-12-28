@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Judge a man by his questions rather than his answers." – Voltaire
+> "You can't have anything worthwhile without difficulties." – Harry S. Truman
 <!--README_QUOTE_END-->
