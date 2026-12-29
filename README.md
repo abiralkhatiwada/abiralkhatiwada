@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "You can't have anything worthwhile without difficulties." – Harry S. Truman
+> "The only way round is through." – Robert Frost
 <!--README_QUOTE_END-->
