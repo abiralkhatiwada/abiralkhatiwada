@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "The only way round is through." – Robert Frost
+> "Begin now to be what you will be hereafter." – St. Jerome
 <!--README_QUOTE_END-->
