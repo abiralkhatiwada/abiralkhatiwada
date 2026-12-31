@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Begin now to be what you will be hereafter." – St. Jerome
+> "For your life to be great, your faith must be bigger than your fear." – Robin Sharma
 <!--README_QUOTE_END-->
