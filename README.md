@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "For your life to be great, your faith must be bigger than your fear." – Robin Sharma
+> "Live, travel, adventure, bless, and don't be sorry." – Jack Kerouac
 <!--README_QUOTE_END-->
