@@ -41,5 +41,5 @@ I’m a **Full Stack & Mobile Application Developer** who enjoys building scalab
 
 
 <!--README_QUOTE_START-->
-> "Live, travel, adventure, bless, and don't be sorry." – Jack Kerouac
+> "A different result requires doing something different." – Gary Keller
 <!--README_QUOTE_END-->
